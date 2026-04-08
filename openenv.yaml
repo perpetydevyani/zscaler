@@ -1,0 +1,6 @@
+name: dev-assistant-env
+description: Developer assistant tasks
+tasks:
+  - easy
+  - medium
+  - hard
